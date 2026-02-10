@@ -1,0 +1,172 @@
+/* ==================== Général ==================== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #fefefe, #cfe2f3);
+  color: #2c3e50;
+  padding: 20px;
+  margin: 0;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+/* Formulaire principal */
+form {
+  max-width: 950px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Cartes de matchs */
+.match {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fdfdfd;
+  border-radius: 15px;
+  padding: 15px 20px;
+  margin: 12px 0;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.match:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Logos */
+.match img {
+  width: 36px;
+  height: 22px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+/* Équipes */
+.match strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 240px;
+  justify-content: flex-start;
+  font-size: 1em;
+}
+
+/* Inputs pronostics */
+input[type="number"] {
+  width: 55px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 5px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+input[type="number"]:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52,152,219,0.5);
+  outline: none;
+}
+
+/* Badges de résultat */
+span {
+  display: inline-block;
+  min-width: 55px;
+  text-align: center;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.9em;
+  transition: 0.3s;
+}
+.faux { background-color: #e74c3c; color: white; }
+.bon-vainqueur { background-color: #f1c40f; color: black; }
+.bon-score { background-color: #2ecc71; color: white; }
+.faux::before { content: "❌ "; }
+.bon-vainqueur::before { content: "▲ "; }
+.bon-score::before { content: "✔ "; }
+
+/* Boutons */
+button {
+  margin: 12px 6px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  font-size: 1em;
+  transition: all 0.3s;
+}
+button:hover { background-color: #217dbb; transform: translateY(-2px); }
+
+/* Total Points */
+#totalPoints {
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #34495e;
+}
+#totalPointsBar {
+  height: 8px;
+  background-color: #2ecc71;
+  border-radius: 4px;
+  width: 0;
+  margin: 5px auto 0;
+  transition: width 1s ease-in-out;
+}
+
+/* Classement */
+#classement {
+  max-width: 500px;
+  margin: 25px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  list-style: none;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+#classement li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  transition: transform 0.3s, background 0.3s;
+}
+#classement li:hover { transform: translateX(5px); background-color: #f0f8ff; }
+#classement li:last-child { border-bottom: none; }
+
+/* Légende */
+#legende { text-align: center; margin: 18px 0; font-weight: bold; }
+#legende span { margin: 0 12px; padding: 6px 14px; border-radius: 12px; font-size: 0.9em; }
+
+/* Responsive */
+@media (max-width: 700px) {
+  .match { flex-direction: column; align-items: center; gap: 6px; }
+  .match strong { justify-content: center; }
+  #classement { width: 90%; }
+}
+/* Conteneur pour chaque groupe */
+.groupe-matches {
+  background-color: #f6f8fa;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+.groupe-matches h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+#matches span#score-reel {
+  font-size: 0.9em;
+  color: #555;
+  margin-left: 10px;
+}

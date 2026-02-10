@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pronos Coupe du Monde 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pronos Coupe du Monde 2026</h1>
+
+<form id="formProno">
+  <input type="text" id="pseudo" placeholder="Ton pseudo" required>
+  <button type="submit">Calculer les points</button>
+  <button type="button" id="resetBtn">Réinitialiser</button>
+</form>
+
+<div id="matches"></div>
+
+<div id="legende">
+  <span class="bon-score">✔ Score exact : 5 pts</span>
+  <span class="bon-vainqueur">▲ Bon vainqueur : 3 pts</span>
+  <span class="faux">❌ Faux : 0 pt</span>
+</div>
+
+<div id="totalPoints">Total : 0 pts</div>
+<div id="totalPointsBar"></div>
+
+<h2>🏆 Classement</h2>
+<ul id="classement"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
